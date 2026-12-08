@@ -59,7 +59,7 @@ Cloudflare Email Service now has native SMTP submission (`smtp.mx.cloudflare.net
 
 ### Prerequisites
 - Node.js: 22, 24, or 26 only
-- `pnpm` >= 9 (uses `pnpm@10` in lockfile)
+- `pnpm` >= 12 (pinned via `packageManager` in `package.json`; pnpm 12 also records itself in `pnpm-lock.yaml`)
 - `make`
 
 ### Commands
