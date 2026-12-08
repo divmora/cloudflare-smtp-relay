@@ -19,8 +19,8 @@ importers:
         version: 2.9.1
     devDependencies:
       nodemailer:
-        specifier: ^10.6.1
-        version: 10.6.1
+        specifier: ^10.6.3
+        version: 10.6.3
 
 packages:
 
@@ -101,6 +101,10 @@ packages:
 
   nodemailer@10.6.1:
     resolution: {integrity: sha512-d7kfFfS/tR4Aca+SBvRaQ+MXKNv7d2JiRe5TxaRcFT/kYMh4GGPnW9aKksTIEvyEbA7d/7HYWE4YPDEHxzJj/g==}
+    engines: {node: '>=20.0.0'}
+
+  nodemailer@10.6.3:
+    resolution: {integrity: sha512-Dv3Q5hYfKOhVzrs6NeJDJm29wurE9pgoVLu7u/o7yvyRQxh1TFTVMPmBtgAZA7SS3SP2nC3RcwMf7vgxlyc21g==}
     engines: {node: '>=20.0.0'}
 
   parseley@0.13.1:
@@ -225,6 +229,8 @@ snapshots:
       tlds: 1.261.0
 
   nodemailer@10.6.1: {}
+
+  nodemailer@10.6.3: {}
 
   parseley@0.13.1:
     dependencies:
