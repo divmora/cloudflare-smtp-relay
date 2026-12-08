@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.5](https://github.com/divmora/cloudflare-smtp-relay/compare/v1.1.4...v1.1.5) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** bump mailparser, smtp-server and nodemailer patch versions ([#64](https://github.com/divmora/cloudflare-smtp-relay/issues/64)) ([b157970](https://github.com/divmora/cloudflare-smtp-relay/commit/b157970fa4e6a446fb02ff726c55b8f825dd611d))
+
 ## [1.1.4](https://github.com/divmora/cloudflare-smtp-relay/compare/v1.1.3...v1.1.4) (2026-11-23)
 
 
