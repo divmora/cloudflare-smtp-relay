@@ -45,7 +45,7 @@ Cloudflare Email Service now has native SMTP submission (`smtp.mx.cloudflare.net
 | `ROADMAP.md` | Living product roadmap tracking pending features, optimizations, and technical debt. |
 | `test-client.js` | Standalone test script using `nodemailer` to simulate sending an email with attachments through the relay. |
 | `test/` | Automated unit test suite using Node.js native test runner (`node --test`). |
-| `Dockerfile` | Alpine-based container definition using `node:26-alpine` and `pnpm`; runs as root by default for compatibility; docker-compose and k8s run it as uid 1000. |
+| `Dockerfile` | Alpine-based container definition using `node:26-alpine3.25` (with `apk upgrade`) and `pnpm`; runs as root by default for compatibility; docker-compose and k8s run it as uid 1000. |
 | `docker-compose.yml` | Local orchestration mounting `config.yml` read-only. |
 | `k8s/` | Kubernetes manifests (`deployment.yaml`, `service.yaml` as ClusterIP, `secret.yaml` for config and token). The image tag in `deployment.yaml` is bumped by Release Please. |
 | `Makefile` | Standardized developer automation targets (`build`, `test`, `lint`, `fmt`, `clean`). |
