@@ -1,4 +1,7 @@
-FROM node:26-alpine
+FROM node:26-alpine3.25
+
+# Pull the latest Alpine security fixes on top of the base image (e.g. zlib, CVE-2026-4738)
+RUN apk upgrade --no-cache
 
 WORKDIR /app
 
