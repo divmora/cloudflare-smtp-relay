@@ -1,5 +1,22 @@
 # Changelog
 
+## [1.1.6](https://github.com/divmora/cloudflare-smtp-relay/compare/v1.1.5...v1.1.6) (2026-12-11)
+
+
+### Bug Fixes
+
+* **docker:** move base image to Alpine 3.25 and apply apk upgrades ([#69](https://github.com/divmora/cloudflare-smtp-relay/issues/69)) ([579f606](https://github.com/divmora/cloudflare-smtp-relay/commit/579f60685ce9fea6f23f0782f812bdd472948091))
+
+
+### Miscellaneous Chores
+
+* **deps:** bump pnpm to 12.26.0 ([#68](https://github.com/divmora/cloudflare-smtp-relay/issues/68)) ([9e92971](https://github.com/divmora/cloudflare-smtp-relay/commit/9e9297165e5cc7862821bb4b83cde48ca0abc9ef))
+
+
+### Continuous Integration
+
+* run Lint PR on pull_request instead of pull_request_target ([#66](https://github.com/divmora/cloudflare-smtp-relay/issues/66)) ([deb38a0](https://github.com/divmora/cloudflare-smtp-relay/commit/deb38a01b8194b795c5ce0ccac9c12d2d952e7a7))
+
 ## [1.1.5](https://github.com/divmora/cloudflare-smtp-relay/compare/v1.1.4...v1.1.5) (2026-12-08)
 
 
