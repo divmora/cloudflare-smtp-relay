@@ -1,18 +1,26 @@
-FROM node:26-alpine3.25
-
-# Pull the latest Alpine security fixes on top of the base image (e.g. zlib, CVE-2026-4738)
-RUN apk upgrade --no-cache
-
+# Install the production dependencies in their own stage, so pnpm and its cache
+# stay out of the final image.
+FROM node:26-alpine3.25 AS deps
 WORKDIR /app
-
-# Install and enable Corepack for pnpm management
 RUN npm install -g corepack && corepack enable
-
-# Copy package files and install production dependencies only
 COPY package.json pnpm-lock.yaml ./
 RUN pnpm install --prod --frozen-lockfile
 
-# Copy only the application code
+FROM node:26-alpine3.25
+
+# Pull the latest Alpine security fixes on top of the base image (e.g. zlib, CVE-2026-4738).
+# VERSION changes on every build, so this layer never comes from the cache.
+# The relay only needs node: npm is removed because the tar library it bundles
+# has CVEs that no npm release fixes yet.
+ARG VERSION=0.0.0-dev
+RUN apk upgrade --no-cache \
+    && rm -rf /usr/local/lib/node_modules/npm /usr/local/bin/npm /usr/local/bin/npx
+
+WORKDIR /app
+
+# Copy the dependencies and only the application code
+COPY package.json ./
+COPY --from=deps /app/node_modules ./node_modules
 COPY index.js ./
 COPY src ./src
 
