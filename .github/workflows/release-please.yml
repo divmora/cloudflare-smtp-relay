@@ -12,3 +12,6 @@ permissions:
 jobs:
   release:
     uses: divmora/.github/.github/workflows/release-please.yml@main
+    # Passes the release app's credentials. Without them the release tag is
+    # pushed with GITHUB_TOKEN, which starts no workflow, so no image is built.
+    secrets: inherit
