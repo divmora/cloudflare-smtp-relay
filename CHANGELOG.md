@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.8](https://github.com/divmora/cloudflare-smtp-relay/compare/v1.1.7...v1.1.8) (2026-12-22)
+
+
+### Continuous Integration
+
+* build the image when a release is tagged ([#79](https://github.com/divmora/cloudflare-smtp-relay/issues/79)) ([ec9c52c](https://github.com/divmora/cloudflare-smtp-relay/commit/ec9c52cbf46f5c74b981ea68538914271e72ac38))
+
 ## [1.1.7](https://github.com/divmora/cloudflare-smtp-relay/compare/v1.1.6...v1.1.7) (2026-12-22)
 
 
