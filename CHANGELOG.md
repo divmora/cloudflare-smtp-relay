@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.1.7](https://github.com/divmora/cloudflare-smtp-relay/compare/v1.1.6...v1.1.7) (2026-12-22)
+
+
+### Bug Fixes
+
+* **docker:** remove npm from the image and refresh Alpine packages ([#78](https://github.com/divmora/cloudflare-smtp-relay/issues/78)) ([d65b504](https://github.com/divmora/cloudflare-smtp-relay/commit/d65b5040d46a6e7a9ef9e110f6ec658a4f8556f8))
+
+
+### Miscellaneous Chores
+
+* **deps:** bump mailparser, smtp-server, nodemailer and pnpm ([#76](https://github.com/divmora/cloudflare-smtp-relay/issues/76)) ([c7c89c5](https://github.com/divmora/cloudflare-smtp-relay/commit/c7c89c54e0587d017d1a5c1960f87e1d831e9c9d))
+
 ## [1.1.6](https://github.com/divmora/cloudflare-smtp-relay/compare/v1.1.5...v1.1.6) (2026-12-11)
 
 
